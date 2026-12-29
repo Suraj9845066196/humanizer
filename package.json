@@ -1,0 +1,11 @@
+{
+  "name": "holdfast", "version": "0.1.0", "private": true, "type": "module",
+  "description": "Rewrites stiff text into natural prose while facts, citations and document formatting stay put.",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "build": "node scripts/build.mjs", "start": "node dist/server.js", "dev": "node scripts/build.mjs && node dist/server.js",
+    "typecheck": "tsc -p .", "test": "node --test tests/engine.test.ts tests/formats.test.ts tests/api.test.ts", "test:browser": "node scripts/build.mjs && node --test tests/e2e.test.ts"
+  },
+  "dependencies": { "docx": "9.8.1", "dompurify": "3.4.14", "jszip": "3.10.1", "marked": "18.1.0", "pdfjs-dist": "6.2.108", "react": "19.2.8", "react-dom": "19.2.8", "zod": "3.25.76" },
+  "devDependencies": { "@types/node": "26.6.3", "esbuild": "0.28.2", "playwright": "1.63.0", "typescript": "6.0.3" }
+}
